@@ -22,8 +22,15 @@
     font-size: 1.125rem;
   }
   .wrap { max-width: 680px; margin: 0 auto; padding: 0 1.5rem; }
-  header { padding: 3.5rem 0 2rem; border-bottom: 1px solid var(--line); }
-  .back { font-family: system-ui, sans-serif; font-size: 0.85rem; color: var(--accent); text-decoration: none; }
+  nav {
+    padding: 2rem 0 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  nav a { color: var(--muted); text-decoration: none; margin-right: 1.1rem; }
+  nav a:hover, nav a.active { color: var(--accent); }
+  header { padding: 2.5rem 0 2rem; border-bottom: 1px solid var(--line); }
   h1 { font-size: clamp(1.9rem, 5vw, 2.4rem); font-weight: 500; margin: 1rem 0 0.5rem; letter-spacing: -0.02em; }
   .intro { color: var(--muted); font-size: 1rem; margin-top: 0.5rem; }
   .note { padding: 2.25rem 0; border-bottom: 1px solid var(--line); }
@@ -38,11 +45,27 @@
 </head>
 <body>
 <div class="wrap">
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="daily.html" class="active">Daily</a>
+    <a href="questions.html">Questions</a>
+    <a href="journal.html">Journal</a>
+    <a href="videos.html">Videos</a>
+    <a href="about.html">About</a>
+  </nav>
   <header>
-    <a class="back" href="index.html">← Not Your Church</a>
     <h1>Daily</h1>
     <p class="intro">Short notes on Mondays, Wednesdays, and Fridays. One honest observation and one question.</p>
   </header>
+
+  <article class="note">
+    <div class="note-date">30 December 2026</div>
+    <h2>The phrase that should be retired before midnight</h2>
+    <p>Every December, someone in a church foyer will look at a person who just survived a brutal year and say, "God never gives you more than you can handle."</p>
+<p>It is meant as comfort. It usually lands like a performance review. If you are barely holding it together, that sentence doesn't reassure you—it quietly implies that your exhaustion is a personal failure.</p>
+<p>Also, for what it's worth, the Bible doesn't actually say that. Paul himself wrote about being burdened far beyond our ability to endure, so that we despaired of life itself. Even the apostles didn't pretend everything was manageable. Sometimes life hands you more than you can carry alone—which is precisely why human presence was supposed to exist in the first place.</p>
+<p class="question">What is one religious cliché you heard during a hard season that made you feel more alone instead of less?</p>
+  </article>
 
   <article class="note">
     <div class="note-date">30 December 2026</div>
