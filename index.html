@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Not Your Church</title>
+<title>Not Your Church — Honest Conversations About Faith & Doubt</title>
 <meta name="description" content="Most people don’t leave church because they stopped believing. They leave because the help they were promised in hard times never arrived.">
 <meta property="og:title" content="Not Your Church">
 <meta property="og:description" content="Most people don’t leave church because they stopped believing. They leave because the help they were promised in hard times never arrived.">
@@ -11,12 +11,15 @@
 <meta property="og:url" content="https://draghiciu75-svg.github.io/not-your-church-faith/">
 <style>
   :root {
-    --bg: #0f1419;
-    --surface: #1a2129;
-    --text: #e8e6e3;
-    --muted: #9a948c;
-    --accent: #c4a574;
-    --line: #2a323c;
+    --bg: #0e1318;
+    --bg-soft: #141b22;
+    --surface: #182029;
+    --text: #ece9e3;
+    --muted: #9b958d;
+    --accent: #caa76d;
+    --line: #26303b;
+    --shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+    --radius: 14px;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
@@ -24,130 +27,476 @@
     background: var(--bg);
     color: var(--text);
     line-height: 1.65;
-    font-size: 1.125rem;
+    font-size: 1.08rem;
   }
-  .wrap { max-width: 680px; margin: 0 auto; padding: 0 1.5rem; }
-  nav {
-    padding: 2rem 0 0;
-    font-family: system-ui, -apple-system, sans-serif;
-    font-size: 0.85rem;
-    color: var(--muted);
-  }
-  nav a { color: var(--muted); text-decoration: none; margin-right: 1.1rem; }
-  nav a:hover, nav a.active { color: var(--accent); }
-  header {
-    padding: 2.5rem 0 3rem;
+  a { color: inherit; }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 0 1.5rem; }
+  .sans { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(14, 19, 24, 0.9);
+    backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--line);
   }
+  .topbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 0;
+    flex-wrap: wrap;
+  }
+  .brand {
+    font-size: 0.82rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--text);
+  }
+  nav { display: flex; flex-wrap: wrap; gap: 1.25rem; font-size: 0.9rem; }
+  nav a { color: var(--muted); text-decoration: none; transition: color 0.15s; }
+  nav a:hover, nav a.active { color: var(--accent); font-weight: 500; }
+
+  .hero {
+    padding: 4.5rem 0 4rem;
+    background: radial-gradient(circle at 80% 15%, rgba(202, 167, 109, 0.12), transparent 55%);
+    border-bottom: 1px solid var(--line);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.85fr;
+    gap: 3.5rem;
+    align-items: center;
+  }
   .eyebrow {
-    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.76rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+  h1 {
+    font-size: clamp(2.25rem, 4.8vw, 3.3rem);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.25rem;
+  }
+  h1 em { font-style: italic; color: var(--accent); }
+  .hero-lead {
+    font-size: 1.22rem;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+    color: var(--text);
+  }
+  .hero-sub {
+    color: var(--muted);
+    font-size: 1.02rem;
+    margin-bottom: 2rem;
+  }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 0.85rem; }
+  .btn {
+    display: inline-block;
+    padding: 0.8rem 1.4rem;
+    border-radius: 999px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.15s, background 0.15s, border-color 0.15s;
+  }
+  .btn-primary {
+    background: var(--accent);
+    color: #0e1318;
+    border: 1px solid var(--accent);
+  }
+  .btn-primary:hover { transform: translateY(-1px); background: #d9b880; }
+  .btn-ghost {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--line);
+    font-weight: 500;
+  }
+  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+  .portrait-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+  .portrait-frame {
+    aspect-ratio: 4 / 4.4;
+    background: linear-gradient(145deg, #1d2732, #121820);
+    overflow: hidden;
+  }
+  .portrait-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .portrait-meta { padding: 1.25rem 1.4rem; }
+  .portrait-meta strong { display: block; font-size: 1.02rem; margin-bottom: 0.2rem; }
+  .portrait-meta span { font-size: 0.86rem; color: var(--muted); }
+
+  section { padding: 4.5rem 0; border-bottom: 1px solid var(--line); }
+  .sec-head { max-width: 660px; margin-bottom: 2.5rem; }
+  h2 {
+    font-size: clamp(1.75rem, 3.2vw, 2.25rem);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.85rem;
+  }
+  h2 em { font-style: italic; color: var(--accent); }
+  .sec-lead { color: var(--muted); font-size: 1.04rem; }
+
+  .cards-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.35rem;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.85rem;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.18s, border-color 0.18s, box-shadow 0.18s;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+    box-shadow: var(--shadow);
+  }
+  .card-num {
     font-size: 0.75rem;
     letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--accent);
-    margin-bottom: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.7rem;
   }
-  h1 {
-    font-size: clamp(2.4rem, 6vw, 3.4rem);
+  .card h3 {
+    font-size: 1.28rem;
     font-weight: 500;
-    line-height: 1.1;
-    letter-spacing: -0.02em;
-    margin-bottom: 1.5rem;
+    line-height: 1.3;
+    margin-bottom: 0.7rem;
   }
-  .hero-lead {
-    font-size: 1.35rem;
+  .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.25rem; }
+  .card-link {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  .photo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+  }
+  .photo-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    text-decoration: none;
+    transition: transform 0.18s, border-color 0.18s, box-shadow 0.18s;
+  }
+  .photo-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+    box-shadow: var(--shadow);
+  }
+  .photo-thumb {
+    aspect-ratio: 4 / 3;
+    background: linear-gradient(135deg, #222c37, #141a21);
+    overflow: hidden;
+  }
+  .photo-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .photo-body { padding: 1.2rem; }
+  .photo-body .card-num { margin-bottom: 0.35rem; }
+  .photo-body h3 { font-size: 1.15rem; font-weight: 500; margin-bottom: 0.35rem; }
+  .photo-body p { font-size: 0.9rem; color: var(--muted); line-height: 1.45; }
+
+  .pillars {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+  .pillar h3 { font-size: 1.2rem; font-weight: 500; margin-bottom: 0.5rem; }
+  .pillar p { color: var(--muted); font-size: 0.96rem; }
+
+  .banner-card {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+  .banner-card h3 { font-size: 1.55rem; font-weight: 500; margin-bottom: 0.5rem; }
+  .banner-card p { color: var(--muted); max-width: 540px; }
+
+  .quote-block {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .quote-block blockquote {
+    font-size: clamp(1.35rem, 2.8vw, 1.75rem);
+    font-style: italic;
     line-height: 1.45;
     color: var(--text);
-    margin-bottom: 1.75rem;
-    font-weight: 400;
-  }
-  .hero-sub {
-    color: var(--muted);
-    font-size: 1.05rem;
-    max-width: 38em;
     margin-bottom: 1rem;
   }
-  .byline {
-    margin-top: 2.5rem;
-    font-family: system-ui, -apple-system, sans-serif;
-    font-size: 0.9rem;
-    color: var(--muted);
+  .quote-block .sans { font-size: 0.88rem; color: var(--muted); }
+
+  footer { padding: 3.5rem 0 4rem; font-size: 0.9rem; color: var(--muted); }
+  .footer-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--line);
   }
-  .byline strong { color: var(--text); font-weight: 600; }
-  section { padding: 3.5rem 0; border-bottom: 1px solid var(--line); }
-  h2 {
-    font-size: 1.5rem;
-    font-weight: 500;
-    margin-bottom: 1.25rem;
-    letter-spacing: -0.01em;
-  }
-  p { margin-bottom: 1.15rem; }
-  p:last-child { margin-bottom: 0; }
-  .essays ul { list-style: none; padding: 0; }
-  .essays li { margin-bottom: 0.85rem; }
-  .essays a { color: var(--accent); text-decoration: none; }
-  .essays .soon { color: var(--muted); }
-  footer {
-    padding: 3rem 0 4rem;
-    font-family: system-ui, -apple-system, sans-serif;
-    font-size: 0.9rem;
-    color: var(--muted);
-  }
-  footer a { color: var(--accent); text-decoration: none; }
-  footer a:hover { text-decoration: underline; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+  .footer-links a { color: var(--muted); text-decoration: none; }
+  .footer-links a:hover { color: var(--accent); }
   .cross {
-    margin-top: 1.5rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--line);
+    margin-top: 1.75rem;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  .cross a { color: var(--accent); text-decoration: none; font-weight: 500; }
+  .cross a:hover { text-decoration: underline; }
+
+  @media (max-width: 860px) {
+    .hero-grid, .cards-3, .pillars { grid-template-columns: 1fr; }
+    .photo-grid { grid-template-columns: repeat(2, 1fr); }
+    .portrait-card { max-width: 380px; }
+  }
+  @media (max-width: 520px) {
+    .photo-grid { grid-template-columns: 1fr; }
   }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <nav>
-    <a href="index.html" class="active">Home</a>
-    <a href="daily.html">Daily</a>
-    <a href="questions.html">Questions</a>
-    <a href="journal.html">Journal</a>
-    <a href="videos.html">Videos</a>
-    <a href="about.html">About</a>
-  </nav>
 
-  <header>
-    <div class="eyebrow">Not Your Church</div>
-    <h1>Most people don’t leave church because they stopped believing.</h1>
-    <p class="hero-lead">They leave because the help they were promised in hard times never arrived.</p>
-    <p class="hero-sub">You outgrew the institution. Not the questions.</p>
-    <p class="hero-sub">This is a space for honest conversations about faith, doubt, Scripture, and what remains when the language of presence outran the actual presence.</p>
-    <div class="byline"><strong>Constantin Daniel Ziegler</strong><br>M.A. Theology · 20+ years of pastoral conversations</div>
-  </header>
-
-  <section>
-    <h2>About</h2>
-    <p>For more than two decades, I sat with people who were still willing to use Christian language — and who had been left alone in the moments when that language mattered most.</p>
-    <p>Churches are often very good at promising accompaniment. They are less reliable at delivering it when life becomes harsh, prolonged, or inexplicable. Many people did not lose faith first. They lost the experience of being helped.</p>
-    <p>Not Your Church exists for those who are still working with Christian categories (Scripture, prayer, community, doubt, God) but no longer trust the institutions that used those categories to make promises they could not keep.</p>
-    <p>I will not pretend the help was there when it was not. I will also not pretend that every honest question must end in departure.</p>
-    <p>The requirement here is only that we stop protecting the institution from the truth of what people actually experienced.</p>
-  </section>
-
-  <section class="essays" id="essays">
-    <h2>Essays</h2>
-    <ul>
-      <li><a href="notes.html">Notes</a> — short lines on grief, guilt, silence, and doubt</li>
-      <li class="soon">When the help never arrived (coming soon)</li>
-      <li class="soon">Silence after the promise (coming soon)</li>
-      <li class="soon">Reading Scripture after disappointment (coming soon)</li>
-    </ul>
-  </section>
-
-  <footer>
-    <p>Independent. Founder-led. Not therapy.</p>
-    <p style="margin-top: 0.75rem;"><a href="mailto:11constantindan@gmail.com">Write to me</a></p>
-    <div class="cross">
-      If Christian categories no longer work for you → <a href="https://draghiciu75-svg.github.io/what-remains-sacred/">What Remains Sacred</a>
-    </div>
-  </footer>
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <a href="index.html" class="brand sans">Not Your Church</a>
+    <nav class="sans">
+      <a href="index.html" class="active">Home</a>
+      <a href="daily.html">Daily</a>
+      <a href="questions.html">Questions</a>
+      <a href="journal.html">Journal</a>
+      <a href="videos.html">Videos</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
 </div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow sans">Faith · Doubt · Scripture</div>
+      <h1>Most people don’t leave church because they <em>stopped believing.</em></h1>
+      <p class="hero-lead">They leave because the help they were promised in hard times never arrived.</p>
+      <p class="hero-sub">You outgrew the institution, not the questions. I have a theology degree, which means I’m professionally qualified to tell you that a casserole and a cliché are not a support system.</p>
+      <div class="btn-row sans">
+        <a href="daily.html" class="btn btn-primary">Read today’s note →</a>
+        <a href="#essays" class="btn btn-ghost">Browse essays</a>
+      </div>
+    </div>
+
+    <aside class="portrait-card">
+      <div class="portrait-frame">
+        <img src="images/portrait.jpg" alt="Constantin Daniel Ziegler" onerror="this.style.display='none'">
+      </div>
+      <div class="portrait-meta sans">
+        <strong>Constantin Daniel Ziegler</strong>
+        <span>M.A. Theology · 20+ years of pastoral conversations</span>
+      </div>
+    </aside>
+  </div>
+</header>
+
+<section id="essays">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow sans">Start where you are</div>
+      <h2>When the language of presence <em>outran the actual presence.</em></h2>
+      <p class="sec-lead">For people who still work with Christian categories—Scripture, prayer, doubt, God—but no longer trust institutions that couldn’t keep their promises.</p>
+    </div>
+
+    <div class="cards-3">
+      <a href="when-the-help-never-arrived.html" class="card">
+        <div>
+          <div class="card-num sans">01 · Church Hurt</div>
+          <h3>When the help never arrived</h3>
+          <p>Why most departures begin with an empty room long before they become a doctrinal debate.</p>
+        </div>
+        <span class="card-link sans">Read the essay →</span>
+      </a>
+
+      <a href="silence-after-the-promise.html" class="card">
+        <div>
+          <div class="card-num sans">02 · Silence</div>
+          <h3>Silence after the promise</h3>
+          <p>Sitting with unanswered prayer without reaching for cheap slogans about “God’s timing.”</p>
+        </div>
+        <span class="card-link sans">Read the essay →</span>
+      </a>
+
+      <a href="reading-scripture-after-disappointment.html" class="card">
+        <div>
+          <div class="card-num sans">03 · Scripture</div>
+          <h3>Reading Scripture after disappointment</h3>
+          <p>How to open the text again when verses have been used to shut down your pain.</p>
+        </div>
+        <span class="card-link sans">Read the essay →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow sans">Explore at your own pace</div>
+      <h2>One honest room. <em>Four ways in.</em></h2>
+      <p class="sec-lead">No sermons, no guilt trips, and no pressure to resolve your doubts by Sunday morning.</p>
+    </div>
+
+    <div class="photo-grid">
+      <a href="daily.html" class="photo-card">
+        <div class="photo-thumb">
+          <img src="images/card-daily.jpg" alt="Quiet morning light" onerror="this.style.display='none'">
+        </div>
+        <div class="photo-body">
+          <div class="card-num sans">01 / Mon · Wed · Fri</div>
+          <h3>Daily Notes</h3>
+          <p>Short, honest notes on faith, doubt, and clichés worth retiring.</p>
+        </div>
+      </a>
+
+      <a href="questions.html" class="photo-card">
+        <div class="photo-thumb">
+          <img src="images/card-questions.jpg" alt="Honest conversation" onerror="this.style.display='none'">
+        </div>
+        <div class="photo-body">
+          <div class="card-num sans">02 / Reader Q&A</div>
+          <h3>Questions</h3>
+          <p>The questions you weren’t allowed to ask in Bible study, answered plainly.</p>
+        </div>
+      </a>
+
+      <a href="journal.html" class="photo-card">
+        <div class="photo-thumb">
+          <img src="images/card-journal.jpg" alt="Open book and journal" onerror="this.style.display='none'">
+        </div>
+        <div class="photo-body">
+          <div class="card-num sans">03 / Offline</div>
+          <h3>Private Journal</h3>
+          <p>Stored only in your browser. No pastor looking over your shoulder.</p>
+        </div>
+      </a>
+
+      <a href="videos.html" class="photo-card">
+        <div class="photo-thumb">
+          <img src="images/card-videos.jpg" alt="Quiet path" onerror="this.style.display='none'">
+        </div>
+        <div class="photo-body">
+          <div class="card-num sans">04 / In Motion</div>
+          <h3>Short Reflections</h3>
+          <p>Short vertical reflections on church hurt, doubt, and guilt.</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow sans">How this room works</div>
+      <h2>Truth over institutional protection.</h2>
+    </div>
+    <div class="pillars">
+      <div class="pillar">
+        <h3>No pretending</h3>
+        <p>I will not pretend the help was there when it was not. Naming what failed is the beginning of honesty, not rebellion.</p>
+      </div>
+      <div class="pillar">
+        <h3>No agenda</h3>
+        <p>I will not drag you back into a pew, and I will not push you out of faith. Both staying and leaving can be honest responses.</p>
+      </div>
+      <div class="pillar">
+        <h3>Real human replies</h3>
+        <p>No automated chat pretending to care. Just one theologian who takes faith seriously—and his own certainty with a grain of salt.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="banner-card">
+      <div>
+        <div class="eyebrow sans">Direct conversation · Personal reply</div>
+        <h3>Bring the question you’ve been carrying.</h3>
+        <p>You don’t need a polished argument or a neat conclusion. Write directly and I will reply personally when I can.</p>
+      </div>
+      <a href="mailto:11constantindan@gmail.com" class="btn btn-primary sans">Write to Constantin →</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap quote-block">
+    <blockquote>“The requirement here is only that we stop protecting the institution from the truth of what people actually experienced.”</blockquote>
+    <div class="sans"><a href="about.html" style="color: var(--accent); text-decoration: none;">Read my story →</a> &nbsp;·&nbsp; <a href="questions.html" style="color: var(--accent); text-decoration: none;">Browse Q&A →</a></div>
+  </div>
+</section>
+
+<footer class="sans">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <strong style="color: var(--text);">Not Your Church</strong><br>
+        Independent. Founder-led. Not therapy. In acute crisis: 988 (US/CA) · 112 (EU/RO) · 0800 111 0 111 (DE).
+      </div>
+      <div class="footer-links">
+        <a href="daily.html">Daily</a>
+        <a href="questions.html">Questions</a>
+        <a href="journal.html">Journal</a>
+        <a href="videos.html">Videos</a>
+        <a href="about.html">About</a>
+        <a href="mailto:11constantindan@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="cross">
+      <span>© 2026 Constantin Daniel Ziegler</span>
+      <span>If Christian categories no longer work for you → <a href="https://draghiciu75-svg.github.io/what-remains-sacred/">What Remains Sacred</a></span>
+    </div>
+  </div>
+</footer>
+
 </body>
 </html>
