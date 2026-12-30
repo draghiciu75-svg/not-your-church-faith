@@ -205,6 +205,11 @@
     .hero-photo { justify-self: start; max-width: 380px; }
     .photo-grid { grid-template-columns: repeat(2, 1fr); }
   }
+  @media (max-width: 720px) {
+    .nav { height: auto; padding: 12px 0; }
+    .nav-links { gap: 12px; font-size: 0.82rem; }
+    .nav-links a { white-space: nowrap; }
+  }
   @media (max-width: 540px) {
     .trust, .photo-grid { grid-template-columns: 1fr; }
   }
