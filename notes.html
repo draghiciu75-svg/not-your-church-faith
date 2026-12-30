@@ -5,58 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Notes — Not Your Church</title>
 <meta name="description" content="Short notes on grief, guilt, silence, and what remains when the language of presence outran the actual presence.">
-<style>
-  :root {
-    --bg: #0f1419;
-    --text: #e8e6e3;
-    --muted: #9a948c;
-    --accent: #c4a574;
-    --line: #2a323c;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.7;
-    font-size: 1.125rem;
-  }
-  .wrap { max-width: 680px; margin: 0 auto; padding: 0 1.5rem; }
-  nav {
-    padding: 2rem 0 0;
-    font-family: system-ui, -apple-system, sans-serif;
-    font-size: 0.85rem;
-    color: var(--muted);
-  }
-  nav a { color: var(--muted); text-decoration: none; margin-right: 1.1rem; }
-  nav a:hover, nav a.active { color: var(--accent); }
-  header { padding: 2.5rem 0 2rem; border-bottom: 1px solid var(--line); }
-  h1 { font-size: clamp(1.9rem, 5vw, 2.4rem); font-weight: 500; margin: 1rem 0 0.5rem; letter-spacing: -0.02em; }
-  .intro { color: var(--muted); font-size: 1rem; margin-top: 0.5rem; }
-  .note { padding: 2.25rem 0; border-bottom: 1px solid var(--line); }
-  .note h2 { font-size: 1.25rem; font-weight: 500; margin-bottom: 0.75rem; }
-  .note p { margin-bottom: 0.9rem; }
-  .note .source { font-family: system-ui, sans-serif; font-size: 0.8rem; color: var(--muted); margin-top: 0.5rem; }
-  footer { padding: 2.5rem 0 3rem; font-family: system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); }
-  footer a { color: var(--accent); text-decoration: none; }
-</style>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="wrap">
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="daily.html">Daily</a>
-    <a href="questions.html">Questions</a>
-    <a href="journal.html">Journal</a>
-    <a href="videos.html">Videos</a>
-    <a href="about.html">About</a>
-  </nav>
-  <header>
-    <h1>Notes</h1>
-    <p class="intro">Short lines from years of sitting with people. Not sermons. Not slogans.</p>
-  </header>
 
-  <article class="note">
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="index.html" class="logo">“Not Your Church”<span>.</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="daily.html" class="active">Daily</a>
+      <a href="questions.html">Questions</a>
+      <a href="journal.html">Journal</a>
+      <a href="videos.html">Videos</a>
+      <a href="about.html">About</a>
+      <a href="mailto:11constantindan@gmail.com" class="btn btn-amber">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="content-wrap">
+      <h1>Notes</h1>
+    <p class="intro">Short lines from years of sitting with people. Not sermons. Not slogans.</p>
+    </div>
+  </section>
+
+  <div class="page-body">
+    <div class="content-wrap">
+<article class="note">
     <h2>Grief does not need to be fixed quickly</h2>
     <p>Grief does not need to be fixed quickly. The verse that promises comfort does not come with a deadline. Presence is not the same as resolution.</p>
     <p class="source">From conversations about loss</p>
@@ -91,11 +69,32 @@
     <p>Forgiveness frees a person from bitterness. It does not require welcoming abuse back. Releasing a grudge and rebuilding trust are different tasks. Safety comes first.</p>
     <p class="source">From conversations about boundaries</p>
   </article>
+    </div>
+  </div>
+</main>
 
-  <footer>
-    <p>Independent. Founder-led. Not therapy.</p>
-    <p style="margin-top: 1rem;"><a href="index.html">← Back to Not Your Church</a></p>
-  </footer>
-</div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="index.html" class="logo">“Not Your Church”<span>.</span></a>
+        <p style="margin-top:8px;">Honest conversations about faith and doubt. Independent. Founder-led. Not therapy.</p>
+      </div>
+      <div class="foot-links">
+        <a href="daily.html">Daily</a>
+        <a href="questions.html">Questions</a>
+        <a href="journal.html">Journal</a>
+        <a href="videos.html">Videos</a>
+        <a href="about.html">About</a>
+        <a href="mailto:11constantindan@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <span>Not therapy or medical advice. In acute crisis: 988 (US/CA) · 112 (EU/RO) · 0800 111 0 111 (DE). © 2026 Constantin Daniel Ziegler.</span>
+      <span>If Christian categories no longer work for you → <a href="https://draghiciu75-svg.github.io/what-remains-sacred/">What Remains Sacred</a></span>
+    </div>
+  </div>
+</footer>
+
 </body>
 </html>

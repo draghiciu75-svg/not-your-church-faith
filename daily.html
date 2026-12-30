@@ -5,60 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Daily — Not Your Church</title>
 <meta name="description" content="Short, honest notes on faith, doubt, and what remains when help was promised but never arrived.">
-<style>
-  :root {
-    --bg: #f4f6f8;
-    --text: #1a2332;
-    --muted: #5a6570;
-    --accent: #2c4a6e;
-    --line: #d8dee4;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.7;
-    font-size: 1.125rem;
-  }
-  .wrap { max-width: 680px; margin: 0 auto; padding: 0 1.5rem; }
-  nav {
-    padding: 2rem 0 0;
-    font-family: system-ui, -apple-system, sans-serif;
-    font-size: 0.85rem;
-    color: var(--muted);
-  }
-  nav a { color: var(--muted); text-decoration: none; margin-right: 1.1rem; }
-  nav a:hover, nav a.active { color: var(--accent); }
-  header { padding: 2.5rem 0 2rem; border-bottom: 1px solid var(--line); }
-  h1 { font-size: clamp(1.9rem, 5vw, 2.4rem); font-weight: 500; margin: 1rem 0 0.5rem; letter-spacing: -0.02em; }
-  .intro { color: var(--muted); font-size: 1rem; margin-top: 0.5rem; }
-  .note { padding: 2.25rem 0; border-bottom: 1px solid var(--line); }
-  .note-date { font-family: system-ui, sans-serif; font-size: 0.8rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.4rem; }
-  .note h2 { font-size: 1.35rem; font-weight: 500; margin-bottom: 0.75rem; letter-spacing: -0.01em; }
-  .note p { margin-bottom: 0.9rem; }
-  .note .question { margin-top: 1rem; font-style: italic; color: var(--muted); }
-  footer { padding: 2.5rem 0 3rem; font-family: system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); }
-  footer a { color: var(--accent); text-decoration: none; }
-  .ask { margin-top: 1.25rem; }
-</style>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="wrap">
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="daily.html" class="active">Daily</a>
-    <a href="questions.html">Questions</a>
-    <a href="journal.html">Journal</a>
-    <a href="videos.html">Videos</a>
-    <a href="about.html">About</a>
-  </nav>
-  <header>
-    <h1>Daily</h1>
-    <p class="intro">Short notes on Mondays, Wednesdays, and Fridays. One honest observation and one question.</p>
-  </header>
 
-  <article class="note">
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="index.html" class="logo">“Not Your Church”<span>.</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="daily.html" class="active">Daily</a>
+      <a href="questions.html">Questions</a>
+      <a href="journal.html">Journal</a>
+      <a href="videos.html">Videos</a>
+      <a href="about.html">About</a>
+      <a href="mailto:11constantindan@gmail.com" class="btn btn-amber">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="content-wrap">
+      <h1>Daily</h1>
+    <p class="intro">Short notes on Mondays, Wednesdays, and Fridays. One honest observation and one question.</p>
+    </div>
+  </section>
+
+  <div class="page-body">
+    <div class="content-wrap">
+<article class="note">
     <div class="note-date">30 December 2026</div>
     <h2>The phrase that should be retired before midnight</h2>
     <p>Every December, someone in a church foyer will look at a person who just survived a brutal year and say, "God never gives you more than you can handle."</p>
@@ -82,12 +58,32 @@
 <p>Over time that teaches a quiet lesson: your pain is less important than protecting the framework. Once someone learns that lesson, they rarely unlearn it inside the same walls.</p>
 <p class="question">Where did an answer arrive before anyone had really listened?</p>
   </article>
+    </div>
+  </div>
+</main>
 
-  <footer>
-    <p>Independent. Founder-led. Not therapy.</p>
-    <p class="ask"><a href="questions.html">Questions & answers</a> · <a href="mailto:11constantindan@gmail.com">Ask a question</a></p>
-    <p style="margin-top: 1rem;"><a href="index.html">← Back to Not Your Church</a></p>
-  </footer>
-</div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="index.html" class="logo">“Not Your Church”<span>.</span></a>
+        <p style="margin-top:8px;">Honest conversations about faith and doubt. Independent. Founder-led. Not therapy.</p>
+      </div>
+      <div class="foot-links">
+        <a href="daily.html">Daily</a>
+        <a href="questions.html">Questions</a>
+        <a href="journal.html">Journal</a>
+        <a href="videos.html">Videos</a>
+        <a href="about.html">About</a>
+        <a href="mailto:11constantindan@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <span>Not therapy or medical advice. In acute crisis: 988 (US/CA) · 112 (EU/RO) · 0800 111 0 111 (DE). © 2026 Constantin Daniel Ziegler.</span>
+      <span>If Christian categories no longer work for you → <a href="https://draghiciu75-svg.github.io/what-remains-sacred/">What Remains Sacred</a></span>
+    </div>
+  </div>
+</footer>
+
 </body>
 </html>
