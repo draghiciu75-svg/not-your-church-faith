@@ -22,8 +22,15 @@
     font-size: 1.125rem;
   }
   .wrap { max-width: 680px; margin: 0 auto; padding: 0 1.5rem; }
-  header { padding: 3.5rem 0 2rem; border-bottom: 1px solid var(--line); }
-  .back { font-family: system-ui, sans-serif; font-size: 0.85rem; color: var(--accent); text-decoration: none; }
+  nav {
+    padding: 2rem 0 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  nav a { color: var(--muted); text-decoration: none; margin-right: 1.1rem; }
+  nav a:hover, nav a.active { color: var(--accent); }
+  header { padding: 2.5rem 0 2rem; border-bottom: 1px solid var(--line); }
   h1 { font-size: clamp(1.9rem, 5vw, 2.4rem); font-weight: 500; margin: 1rem 0 0.5rem; letter-spacing: -0.02em; }
   .intro { color: var(--muted); font-size: 1rem; margin-top: 0.5rem; }
   .qa { padding: 2.25rem 0; border-bottom: 1px solid var(--line); }
@@ -37,18 +44,58 @@
 </head>
 <body>
 <div class="wrap">
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="daily.html">Daily</a>
+    <a href="questions.html" class="active">Questions</a>
+    <a href="journal.html">Journal</a>
+    <a href="videos.html">Videos</a>
+    <a href="about.html">About</a>
+  </nav>
   <header>
-    <a class="back" href="index.html">← Not Your Church</a>
     <h1>Questions</h1>
     <p class="intro">Anonymized questions from readers, answered at length. Newest first.</p>
   </header>
 
   <article class="qa">
-    <div class="qa-date">Sample</div>
-    <h2>How do I stay when the help never came?</h2>
-    <p class="question">“I still believe, but I don’t trust the church anymore. Is that allowed?”</p>
-    <p>[400–800 word answer goes here. Steelman the tension, offer one lived moment, then state where you land.]</p>
+    <div class="qa-date">30 December 2026</div>
+    <h2>Can you love Jesus and still be exhausted by church?</h2>
+    <p class="question">Can you love Jesus and still be exhausted by church?</p>
+    <p>Yes. Questioning a rigid system or a guilt-driven culture does not mean abandoning truth, compassion, or meaning. Faith, community, and institutional authority are not the same thing. Many people did not lose faith first. They lost the experience of being helped when the hard season lasted longer than a prayer request.</p>
+<p>The strongest version of the other view is that a healthy church provides practical care no isolated person can easily replace. That is sometimes true. It is also true that the language of guaranteed presence is often used before anyone has counted the cost of actually staying. The gap between those two is what many people are responding to when they leave.</p>
+<p>Question: Where did the promise of accompaniment outrun the actual presence?</p>
+  </article>
 
+  <article class="qa">
+    <div class="qa-date">28 December 2026</div>
+    <h2>Why does God sometimes feel like He is on Do Not Disturb?</h2>
+    <p class="question">Why does God sometimes feel like He is on Do Not Disturb?</p>
+    <p>If proof were coercive, faith would be fear-based rather than free. The Psalms preserve uncomfortable questions without forcing quick certainty. Silence does not automatically mean abandonment, but it also does not automatically mean a lesson is being taught. Explaining suffering too quickly is usually a way of protecting the framework, not the person sitting in it.</p>
+<p>Question: What explanation arrived before anyone had really listened?</p>
+  </article>
+
+  <article class="qa">
+    <div class="qa-date">26 December 2026</div>
+    <h2>Is doubt a sin, or proof that my mind still works?</h2>
+    <p class="question">Is doubt a sin, or proof that my mind still works?</p>
+    <p>From Thomas to the Psalms, honest doubt is not treated as a defect. Asking questions can be an act of intellectual and spiritual honesty. Faith does not require pretending to be certain. The requirement here is only that we stop protecting the institution from the truth of what people actually experienced.</p>
+<p>Question: Where were you taught that certainty was the price of admission?</p>
+  </article>
+
+  <article class="qa">
+    <div class="qa-date">24 December 2026</div>
+    <h2>If I forgive someone, do I have to accept abuse again?</h2>
+    <p class="question">If I forgive someone, do I have to accept abuse again?</p>
+    <p>No. Forgiveness frees a person from bitterness. It does not require welcoming abuse back. Releasing a grudge and rebuilding trust are different tasks. Safety comes first. Boundaries and accountability remain essential even after forgiveness.</p>
+<p>Question: Where were you told that forgiveness required removing a boundary?</p>
+  </article>
+
+  <article class="qa">
+    <div class="qa-date">22 December 2026</div>
+    <h2>What do I do when anxiety hits at 2 a.m.?</h2>
+    <p class="question">What do I do when anxiety hits at 2 a.m.?</p>
+    <p>Slow your breath for sixty seconds. Put down the weight of tomorrow for one minute. Read one grounding word if it helps. Faith can accompany psychological and medical care. It does not replace it. You do not need a cliché. You need your nervous system to have a chance to settle.</p>
+<p>Question: What would it look like to treat the 2 a.m. moment as something that needs presence rather than a slogan?</p>
   </article>
 
   <footer>
