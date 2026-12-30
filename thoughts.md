@@ -11,7 +11,7 @@ Question: What is one religious cliché you heard during a hard season that made
 
 ---
 
-date: 30 December 2026
+date: 28 December 2026
 title: The promise and the empty room
 
 Most of the people I sat with did not leave because a doctrine failed a logic test. They left because someone had told them, in one form or another, that they would not have to face the hardest parts alone — and then they did.
