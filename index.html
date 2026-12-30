@@ -31,6 +31,19 @@
     padding: 4.5rem 0 3rem;
     border-bottom: 1px solid var(--line);
   }
+  .nav {
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 1.75rem;
+  }
+  .nav a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .nav a:hover { text-decoration: underline; }
   .eyebrow {
     font-family: system-ui, -apple-system, sans-serif;
     font-size: 0.75rem;
@@ -97,6 +110,7 @@
 <body>
 <div class="wrap">
   <header>
+    <div class="nav"><a href="daily.html">Daily</a> · <a href="questions.html">Questions</a> · <a href="#essays">Essays</a></div>
     <div class="eyebrow">Not Your Church</div>
     <h1>Most people don’t leave church because they stopped believing.</h1>
     <p class="hero-lead">They leave because the help they were promised in hard times never arrived.</p>
@@ -114,7 +128,7 @@
     <p>The requirement here is only that we stop protecting the institution from the truth of what people actually experienced.</p>
   </section>
 
-  <section class="essays">
+  <section class="essays" id="essays">
     <h2>Essays</h2>
     <ul>
       <li><a href="when-the-help-never-arrived.html">When the help never arrived</a></li>
@@ -125,7 +139,7 @@
 
   <footer>
     <p>Independent. Founder-led. Not therapy.</p>
-    <p style="margin-top: 0.75rem;"><a href="daily.html">Daily</a> · <a href="questions.html">Questions</a> · <a href="mailto:11constantindan@gmail.com">Write to me</a></p>
+    <p style="margin-top: 0.75rem;"><a href="mailto:11constantindan@gmail.com">Write to me</a></p>
     <div class="cross">
       If Christian categories no longer work for you → <a href="https://draghiciu75-svg.github.io/what-remains-sacred/">What Remains Sacred</a>
     </div>
