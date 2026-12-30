@@ -3,71 +3,244 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy — Not Your Church</title>
-<meta name="description" content="How personal data is handled on Not Your Church.">
+<title>Privacy Policy — “Not Your Church”</title>
+<meta name="description" content="How “Not Your Church” handles emails, browser-stored journal entries, bookings, and payments.">
+<meta property="og:url" content="https://draghiciu75-svg.github.io/not-your-church-faith/privacy.html">
 <style>
-  :root { --bg: #fffcf6; --text: #1e293b; --muted: #64748b; --accent: #d96b00; --line: #e7dfd0; }
+  :root {
+    --bg: #fffcf6;
+    --bg-warm: #fff7e6;
+    --bg-alt: #f7f2e7;
+    --surface: #ffffff;
+    --ink: #030712;
+    --body: #1e293b;
+    --muted: #64748b;
+    --accent: #d96b00;
+    --amber: #f5b942;
+    --stone: #e7dfd0;
+    --serif: "Fraunces", Georgia, "Iowan Old Style", serif;
+    --sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: Georgia, "Iowan Old Style", serif; background: var(--bg); color: var(--text); line-height: 1.7; font-size: 1.125rem; }
-  .wrap { max-width: 680px; margin: 0 auto; padding: 0 1.5rem; }
-  nav { padding: 2rem 0 0; font-family: system-ui, sans-serif; font-size: 0.85rem; }
-  nav a { color: var(--muted); text-decoration: none; margin-right: 1.1rem; }
-  nav a:hover { color: var(--accent); }
-  header { padding: 2.5rem 0 2rem; border-bottom: 1px solid var(--line); }
-  h1 { font-size: clamp(1.9rem, 5vw, 2.4rem); font-weight: 500; margin: 1rem 0 0.5rem; }
-  article { padding: 2.5rem 0; }
-  h2 { font-size: 1.35rem; font-weight: 500; margin: 2rem 0 0.75rem; }
-  p, li { margin-bottom: 1rem; }
-  ul { padding-left: 1.25rem; margin-bottom: 1rem; }
-  footer { padding: 2.5rem 0 3rem; font-family: system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); }
-  footer a { color: var(--accent); text-decoration: none; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font: 16px/1.72 var(--sans); -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { color: #a85000; }
+  .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+  .narrow { width: min(760px, calc(100% - 48px)); margin-inline: auto; }
+
+  header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255, 247, 230, 0.96);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  }
+  .nav { height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  .logo { font: 800 1.15rem/1 var(--sans); text-decoration: none; color: var(--ink); letter-spacing: -0.02em; }
+  .logo span { color: var(--accent); }
+  .nav-links { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+  .nav-links a { text-decoration: none; font-size: 0.9rem; font-weight: 500; color: var(--body); }
+  .nav-links a:hover, .nav-links a.active { color: var(--accent); font-weight: 600; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    padding: 10px 18px; border-radius: 10px; font-weight: 700; font-size: 0.88rem;
+    text-decoration: none; background: var(--amber); color: var(--ink);
+    transition: transform 0.16s, background 0.16s;
+  }
+  .btn:hover { background: #e8aa2c; color: var(--ink); transform: translateY(-1px); }
+
+  .hero-band {
+    background: linear-gradient(180deg, #fff7e6 0%, #ffefc9 100%);
+    padding: 58px 0 48px;
+    border-bottom: 1px solid var(--stone);
+  }
+  .eyebrow {
+    font-size: 0.74rem; font-weight: 800; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--accent); margin-bottom: 10px;
+  }
+  h1 {
+    font: 700 clamp(2rem, 4vw, 3rem)/1.1 var(--serif);
+    letter-spacing: -0.025em; margin-bottom: 12px; color: var(--ink);
+  }
+  .meta { font-size: 0.9rem; color: #475569; }
+
+  main section { padding: 48px 0 72px; }
+  .callout {
+    background: var(--bg-warm);
+    border: 1px solid rgba(217, 107, 0, 0.3);
+    border-left: 4px solid var(--accent);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin: 0 0 32px;
+  }
+  .callout strong { color: var(--ink); }
+  .callout p { margin: 0; font-size: 0.96rem; color: var(--body); }
+
+  h2 {
+    font: 700 1.4rem/1.25 var(--serif);
+    color: var(--ink);
+    margin: 34px 0 10px;
+    padding-top: 22px;
+    border-top: 1px solid var(--stone);
+  }
+  h2:first-of-type { margin-top: 8px; padding-top: 0; border-top: 0; }
+  p { color: var(--body); margin-bottom: 1rem; font-size: 1rem; }
+  ul { margin: 0 0 1.15rem 1.35rem; color: var(--body); }
+  li { margin-bottom: 0.5rem; }
+  code.ph {
+    background: #fef3c7;
+    color: #92400e;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.88em;
+  }
+
+  .summary-box {
+    background: var(--surface);
+    border: 1px solid var(--stone);
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin: 22px 0;
+  }
+  .summary-box h3 { font: 700 1rem var(--sans); margin-bottom: 8px; color: var(--ink); }
+
+  footer {
+    background: var(--bg-alt); border-top: 1px solid var(--stone);
+    padding: 42px 0 32px; font-size: 0.88rem; color: var(--body);
+  }
+  .foot {
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px;
+    padding-bottom: 22px; border-bottom: 1px solid var(--stone);
+  }
+  .foot-links { display: flex; gap: 18px; flex-wrap: wrap; }
+  .foot-links a { text-decoration: none; font-weight: 600; color: var(--body); }
+  .foot-links a:hover { color: var(--accent); }
+  .disclaimer {
+    margin-top: 18px; font-size: 0.8rem; color: var(--muted);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  }
+  .disclaimer a { color: var(--accent); font-weight: 600; text-decoration: underline; }
+  @media (max-width: 640px) { .nav { height: auto; padding: 14px 0; } }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="daily.html">Daily</a>
-    <a href="questions.html">Questions</a>
-    <a href="journal.html">Journal</a>
-    <a href="videos.html">Videos</a>
-    <a href="about.html">About</a>
-  </nav>
-  <header>
-    <h1>Privacy</h1>
-    <p style="color: var(--muted); font-size: 0.95rem;">Last updated 30 December 2026</p>
-  </header>
-  <article>
-    <h2>Who is responsible</h2>
-    <p>Constantin Daniel Ziegler is the controller for personal data processed through this site. Contact: <a href="mailto:11constantindan@gmail.com">11constantindan@gmail.com</a>.</p>
 
-    <h2>What data is processed</h2>
-    <p>When you write by email or book a conversation, I may receive:</p>
-    <ul>
-      <li>Your name and email address</li>
-      <li>The content of your message</li>
-      <li>Any details you choose to share about your experiences, including information that may reveal religious or philosophical beliefs</li>
-    </ul>
-    <p>No account is required. No cookies are used for tracking. The journal page stores entries only in your browser.</p>
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo">“Not Your Church”</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="daily.html">Daily</a>
+      <a href="questions.html">Questions</a>
+      <a href="journal.html">Journal</a>
+      <a href="videos.html">Videos</a>
+      <a href="about.html">About</a>
+      <a href="mailto:11constantindan@gmail.com" class="btn">Get in touch</a>
+    </nav>
+  </div>
+</header>
 
-    <h2>Why and on what basis</h2>
-    <p>I process this data solely to reply to you and, if you book one, to prepare for and conduct a conversation. The lawful basis is your consent (Article 6(1)(a) GDPR). Where the content reveals religious or philosophical beliefs, processing also relies on your explicit consent under Article 9(2)(a) GDPR.</p>
+<main>
+  <div class="hero-band">
+    <div class="narrow">
+      <p class="eyebrow">Privacy Policy</p>
+      <h1>Privacy, in plain English.</h1>
+      <p class="meta">Effective date: December 30, 2026 · Intended primarily for readers and clients in the United States</p>
+    </div>
+  </div>
 
-    <h2>How long it is kept</h2>
-    <p>Emails are kept only as long as needed to respond and, if relevant, to complete a booked conversation. After that they are deleted unless you ask otherwise.</p>
+  <section>
+    <div class="narrow">
+      <div class="callout">
+        <p><strong>Short version:</strong> This site runs no tracking ads, sells no personal information, and has no user accounts. The private journal stays strictly inside your own browser. We only see personal details you actively email us or submit when booking a paid conversation.</p>
+      </div>
 
-    <h2>Who sees it</h2>
-    <p>No data is sold or shared with third parties for marketing. Email is handled through the provider I use to receive messages. Paid conversations are booked through a scheduling service that receives only the details needed to arrange the call.</p>
+      <h2>1. Who runs this site</h2>
+      <p>“Not Your Church” (<code>draghiciu75-svg.github.io/not-your-church-faith/</code>) is independently operated by <strong>Constantin Daniel Ziegler</strong> <code class="ph">[Legal Business Name / LLC, if applicable]</code>, based in <code class="ph">[City, State, USA]</code>.</p>
+      <p>Contact email: <a href="mailto:11constantindan@gmail.com">11constantindan@gmail.com</a><br>
+      Mailing address (for formal notices or future mailing-list compliance): <code class="ph">[Business Mailing Address or P.O. Box, City, State, ZIP]</code></p>
 
-    <h2>Your rights</h2>
-    <p>You may request access, correction, deletion, or restriction of your data, and you may withdraw consent at any time. Withdrawal does not affect processing that took place before the withdrawal. You may also lodge a complaint with a supervisory authority.</p>
+      <h2>2. Information we collect (and don’t collect)</h2>
+      <ul>
+        <li><strong>Browsing:</strong> This is a static website hosted on GitHub Pages. I do not set advertising cookies, run cross-site trackers, or build visitor profiles. Like most web hosts, GitHub may temporarily log basic technical request data (such as IP address, browser type, and timestamp) for security and delivery under its own privacy statement.</li>
+        <li><strong>Private Journal (<code>journal.html</code>):</strong> Entries you write in the journal tool are saved locally in your browser (using <code>localStorage</code>) on your device. They are never sent to, read by, or stored on my servers. Clearing your browser storage removes them permanently.</li>
+        <li><strong>Emails you send:</strong> If you email <a href="mailto:11constantindan@gmail.com">11constantindan@gmail.com</a>, I receive your email address, name (if shown), and whatever you choose to include—which may touch on personal beliefs, doubts, church experiences, or difficult life events. <em>Please leave highly sensitive details (such as medical records, financial account numbers, Social Security numbers, or emergency situations) out of an initial email.</em></li>
+        <li><strong>Paid 60-minute conversations:</strong> When you schedule a paid session, I receive the booking details you enter (name, email, time zone, selected time slot) and payment confirmation details (amount, date, billing name/email). I do <strong>not</strong> receive or store your full credit card or bank account number. Video calls are not recorded unless both parties agree in writing in advance.</li>
+        <li><strong>Optional email updates (if enabled):</strong> If you subscribe to a future newsletter or essay list, I collect your email address solely to send those updates. Every email will include a working one-click unsubscribe option and a valid mailing address.</li>
+      </ul>
 
-    <h2>Contact</h2>
-    <p>Questions about this notice: <a href="mailto:11constantindan@gmail.com">11constantindan@gmail.com</a>.</p>
-  </article>
-  <footer>
-    <p><a href="index.html">← Back to Not Your Church</a> · <a href="terms.html">Terms</a></p>
-  </footer>
-</div>
+      <h2>3. How I use your information</h2>
+      <ul>
+        <li>To read and reply to your emails (as time allows).</li>
+        <li>To schedule, confirm, deliver, and reschedule paid 60-minute video conversations.</li>
+        <li>To deliver purchased digital guides or handle refund/support requests.</li>
+        <li>To keep required financial, tax, and accounting records.</li>
+        <li><strong>Anonymized themes only:</strong> I may keep brief notes on recurring questions to guide future essays or workbooks. Any such notes are strictly stripped of names, contact details, dates, and identifying stories.</li>
+      </ul>
+
+      <h2>4. Third-party service providers</h2>
+      <p>I do not sell, rent, or trade your personal information, and I do not share it for third-party marketing. To run the site, respond to email, schedule calls, and accept payments, data passes through the following third-party providers under their own privacy policies:</p>
+      <ul>
+        <li><strong>GitHub Pages</strong> — static website hosting and delivery.</li>
+        <li><strong>Google (Gmail)</strong> — email delivery and correspondence for <code>11constantindan@gmail.com</code>.</li>
+        <li><strong>Scheduling &amp; video tools</strong> (only if you book a call) — such as Cal.com or the video-call link provided in your booking confirmation.</li>
+        <li><strong>Payment &amp; digital checkout providers</strong> (only if you pay) — such as Stripe, PayPal, or the checkout platform displayed at purchase.</li>
+      </ul>
+      <p>These providers may store or process information on servers in the United States or other countries where they operate.</p>
+
+      <h2>5. How long information is kept</h2>
+      <ul>
+        <li><strong>Email threads:</strong> Kept only as long as reasonably needed to reply and maintain context, then periodically cleared or deleted sooner upon your request.</li>
+        <li><strong>Booking details:</strong> Removed periodically once a call is completed and no follow-up is pending.</li>
+        <li><strong>Payment &amp; invoicing records:</strong> Retained as required by US federal and state tax and bookkeeping laws (typically 3 to 7 years), even if you later ask for your conversational emails to be deleted.</li>
+      </ul>
+
+      <h2>6. Your choices &amp; state privacy rights</h2>
+      <p>Regardless of which US state you live in, you can email <a href="mailto:11constantindan@gmail.com">11constantindan@gmail.com</a> to request access to, correction of, or deletion of personal emails or booking details I hold (subject to mandatory tax/legal recordkeeping). I will respond within a reasonable timeframe (generally within 30 days).</p>
+      <p>Depending on your state (for example, California, Virginia, Colorado, or Texas), residents may have statutory rights regarding personal information. Note that as a small independent site, “Not Your Church” typically falls below revenue and data-volume thresholds for comprehensive state privacy statutes—however, we do <strong>not</strong> “sell” or “share” personal information for cross-context behavioral advertising and do not use targeted tracking technologies (Global Privacy Control / Do Not Track signals require no extra action here).</p>
+      <p><strong>Visitors outside the United States (including EEA/UK):</strong> This site and its paid conversations are directed primarily at adults in the United States. If you write from outside the US and voluntarily disclose information about your beliefs or experiences, you consent to that correspondence being processed in the US solely to reply to you, and you may withdraw consent or request deletion at any time by emailing <a href="mailto:11constantindan@gmail.com">11constantindan@gmail.com</a>.</p>
+
+      <h2>7. Minors &amp; children’s privacy</h2>
+      <p>This site and any paid conversations are intended strictly for adults aged <strong>18 and older</strong>. I do not knowingly collect personal information from anyone under 18 (or from children under 13 under COPPA). If you believe a minor has sent personal information, email me and I will delete it promptly.</p>
+
+      <h2>8. Security</h2>
+      <p>This site is served over HTTPS, and I take reasonable, practical steps to limit who can access email and payment accounts (such as strong authentication and minimal data storage). No method of email or online transmission is completely immune to risk, so please treat email accordingly.</p>
+
+      <h2>9. Updates &amp; contact</h2>
+      <p>If this policy changes materially, I will update the effective date at the top of this page. Questions or deletion requests can be sent anytime to <a href="mailto:11constantindan@gmail.com">11constantindan@gmail.com</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="index.html" class="logo">“Not Your Church”</a>
+        <p style="margin-top:8px;">Honest conversations about faith and doubt. Independent. Founder-led. Not therapy.</p>
+      </div>
+      <div class="foot-links">
+        <a href="daily.html">Daily</a>
+        <a href="questions.html">Questions</a>
+        <a href="journal.html">Journal</a>
+        <a href="videos.html">Videos</a>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="mailto:11constantindan@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <span>Not therapy or medical advice. In acute crisis (US): call or text 988, or call 911. Outside the US: 112 (EU) or local emergency services. © 2026 Constantin Daniel Ziegler.</span>
+      <span>If Christian categories no longer work for you → <a href="https://draghiciu75-svg.github.io/what-remains-sacred/">What Remains Sacred</a></span>
+    </div>
+  </div>
+</footer>
+
 </body>
 </html>

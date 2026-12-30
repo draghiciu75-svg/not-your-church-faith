@@ -3,61 +3,237 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Terms — Not Your Church</title>
-<meta name="description" content="Terms for using Not Your Church and for paid conversations.">
+<title>Terms &amp; Refund Policy — “Not Your Church”</title>
+<meta name="description" content="Terms of use, non-clinical disclaimer, cancellation rules, and refund policy for “Not Your Church”.">
+<meta property="og:url" content="https://draghiciu75-svg.github.io/not-your-church-faith/terms.html">
 <style>
-  :root { --bg: #fffcf6; --text: #1e293b; --muted: #64748b; --accent: #d96b00; --line: #e7dfd0; }
+  :root {
+    --bg: #fffcf6;
+    --bg-warm: #fff7e6;
+    --bg-alt: #f7f2e7;
+    --surface: #ffffff;
+    --ink: #030712;
+    --body: #1e293b;
+    --muted: #64748b;
+    --accent: #d96b00;
+    --amber: #f5b942;
+    --stone: #e7dfd0;
+    --serif: "Fraunces", Georgia, "Iowan Old Style", serif;
+    --sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: Georgia, "Iowan Old Style", serif; background: var(--bg); color: var(--text); line-height: 1.7; font-size: 1.125rem; }
-  .wrap { max-width: 680px; margin: 0 auto; padding: 0 1.5rem; }
-  nav { padding: 2rem 0 0; font-family: system-ui, sans-serif; font-size: 0.85rem; }
-  nav a { color: var(--muted); text-decoration: none; margin-right: 1.1rem; }
-  nav a:hover { color: var(--accent); }
-  header { padding: 2.5rem 0 2rem; border-bottom: 1px solid var(--line); }
-  h1 { font-size: clamp(1.9rem, 5vw, 2.4rem); font-weight: 500; margin: 1rem 0 0.5rem; }
-  article { padding: 2.5rem 0; }
-  h2 { font-size: 1.35rem; font-weight: 500; margin: 2rem 0 0.75rem; }
-  p { margin-bottom: 1rem; }
-  footer { padding: 2.5rem 0 3rem; font-family: system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); }
-  footer a { color: var(--accent); text-decoration: none; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font: 16px/1.72 var(--sans); -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { color: #a85000; }
+  .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+  .narrow { width: min(760px, calc(100% - 48px)); margin-inline: auto; }
+
+  header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255, 247, 230, 0.96);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  }
+  .nav { height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  .logo { font: 800 1.15rem/1 var(--sans); text-decoration: none; color: var(--ink); letter-spacing: -0.02em; }
+  .logo span { color: var(--accent); }
+  .nav-links { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+  .nav-links a { text-decoration: none; font-size: 0.9rem; font-weight: 500; color: var(--body); }
+  .nav-links a:hover, .nav-links a.active { color: var(--accent); font-weight: 600; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    padding: 10px 18px; border-radius: 10px; font-weight: 700; font-size: 0.88rem;
+    text-decoration: none; background: var(--amber); color: var(--ink);
+    transition: transform 0.16s, background 0.16s;
+  }
+  .btn:hover { background: #e8aa2c; color: var(--ink); transform: translateY(-1px); }
+
+  .hero-band {
+    background: linear-gradient(180deg, #fff7e6 0%, #ffefc9 100%);
+    padding: 58px 0 48px;
+    border-bottom: 1px solid var(--stone);
+  }
+  .eyebrow {
+    font-size: 0.74rem; font-weight: 800; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--accent); margin-bottom: 10px;
+  }
+  h1 {
+    font: 700 clamp(2rem, 4vw, 3rem)/1.1 var(--serif);
+    letter-spacing: -0.025em; margin-bottom: 12px; color: var(--ink);
+  }
+  .meta { font-size: 0.9rem; color: #475569; }
+
+  main section { padding: 48px 0 72px; }
+  .callout {
+    background: var(--bg-warm);
+    border: 1px solid rgba(217, 107, 0, 0.3);
+    border-left: 4px solid var(--accent);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin: 0 0 32px;
+  }
+  .callout strong { color: var(--ink); }
+  .callout p { margin: 0; font-size: 0.96rem; color: var(--body); }
+
+  h2 {
+    font: 700 1.4rem/1.25 var(--serif);
+    color: var(--ink);
+    margin: 34px 0 10px;
+    padding-top: 22px;
+    border-top: 1px solid var(--stone);
+  }
+  h2:first-of-type { margin-top: 8px; padding-top: 0; border-top: 0; }
+  p { color: var(--body); margin-bottom: 1rem; font-size: 1rem; }
+  ul { margin: 0 0 1.15rem 1.35rem; color: var(--body); }
+  li { margin-bottom: 0.5rem; }
+  code.ph {
+    background: #fef3c7;
+    color: #92400e;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.88em;
+  }
+
+  .summary-box {
+    background: var(--surface);
+    border: 1px solid var(--stone);
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin: 22px 0;
+  }
+  .summary-box h3 { font: 700 1rem var(--sans); margin-bottom: 8px; color: var(--ink); }
+
+  footer {
+    background: var(--bg-alt); border-top: 1px solid var(--stone);
+    padding: 42px 0 32px; font-size: 0.88rem; color: var(--body);
+  }
+  .foot {
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px;
+    padding-bottom: 22px; border-bottom: 1px solid var(--stone);
+  }
+  .foot-links { display: flex; gap: 18px; flex-wrap: wrap; }
+  .foot-links a { text-decoration: none; font-weight: 600; color: var(--body); }
+  .foot-links a:hover { color: var(--accent); }
+  .disclaimer {
+    margin-top: 18px; font-size: 0.8rem; color: var(--muted);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  }
+  .disclaimer a { color: var(--accent); font-weight: 600; text-decoration: underline; }
+  @media (max-width: 640px) { .nav { height: auto; padding: 14px 0; } }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="daily.html">Daily</a>
-    <a href="questions.html">Questions</a>
-    <a href="journal.html">Journal</a>
-    <a href="videos.html">Videos</a>
-    <a href="about.html">About</a>
-  </nav>
-  <header>
-    <h1>Terms</h1>
-    <p style="color: var(--muted); font-size: 0.95rem;">Last updated 30 December 2026</p>
-  </header>
-  <article>
-    <h2>The free writing</h2>
-    <p>Essays, daily notes, questions, and other public pages are free to read. They are not therapy, not pastoral care, and not a substitute for professional help in a crisis.</p>
 
-    <h2>Email</h2>
-    <p>Short questions by email are welcome at no charge. I reply when I can. There is no obligation to answer every message.</p>
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo">“Not Your Church”</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="daily.html">Daily</a>
+      <a href="questions.html">Questions</a>
+      <a href="journal.html">Journal</a>
+      <a href="videos.html">Videos</a>
+      <a href="about.html">About</a>
+      <a href="mailto:11constantindan@gmail.com" class="btn">Get in touch</a>
+    </nav>
+  </div>
+</header>
 
-    <h2>Paid conversations</h2>
-    <p>A dedicated 60-minute video conversation is available for $65 USD. You request it by email; I send a booking link. Payment is handled through the scheduling or payment service indicated at booking. The conversation is a private exchange between two people. It is not therapy and not a professional counseling service.</p>
+<main>
+  <div class="hero-band">
+    <div class="narrow">
+      <p class="eyebrow">Terms &amp; Refund Policy</p>
+      <h1>Clear boundaries before anything starts.</h1>
+      <p class="meta">Effective date: December 30, 2026 · United States</p>
+    </div>
+  </div>
 
-    <h2>Cancellation</h2>
-    <p>You may cancel a booked conversation up to 24 hours before the scheduled time for a full refund. Cancellations inside 24 hours are not refunded unless I cancel or reschedule.</p>
+  <section>
+    <div class="narrow">
+      <div class="callout">
+        <p><strong>Not therapy or emergency care:</strong> “Not Your Church” offers editorial writing and pastoral/reflective conversation—not psychotherapy, licensed counseling, medical care, legal advice, or crisis intervention. <strong>If you are in crisis in the US, call or text 988</strong> (Suicide &amp; Crisis Lifeline, free, 24/7) or call <strong>911</strong>. Outside the US, contact your local emergency number (such as 112 in the EU).</p>
+      </div>
 
-    <h2>Crisis</h2>
-    <p>This site is not for emergencies. In acute crisis: 988 (US/CA) · 112 (EU/RO) · 0800 111 0 111 (DE).</p>
+      <h2>1. Who you are dealing with</h2>
+      <p>These terms govern your use of “Not Your Church” (<code>draghiciu75-svg.github.io/not-your-church-faith/</code>) and any paid 60-minute conversations or digital downloads offered here by <strong>Constantin Daniel Ziegler</strong> <code class="ph">[Legal Business Name / LLC, if applicable]</code>, <code class="ph">[City, State, USA]</code> (<a href="mailto:11constantindan@gmail.com">11constantindan@gmail.com</a>).</p>
 
-    <h2>Contact</h2>
-    <p><a href="mailto:11constantindan@gmail.com">11constantindan@gmail.com</a></p>
-  </article>
-  <footer>
-    <p><a href="index.html">← Back to Not Your Church</a> · <a href="privacy.html">Privacy</a></p>
-  </footer>
-</div>
+      <h2>2. Eligibility</h2>
+      <p>By emailing about a session or purchasing any paid conversation or digital product, you confirm that you are at least <strong>18 years old</strong> and legally able to enter into a simple purchase agreement.</p>
+
+      <h2>3. Scope of conversations (non-clinical)</h2>
+      <p>Writing, reader Q&amp;A, and paid 1-on-1 calls are conversational and reflective only. Constantin holds an M.A. in Theology and has two decades of pastoral conversation experience; he is <strong>not</strong> acting as a licensed therapist, psychologist, physician, attorney, or financial advisor. No therapist-patient, doctor-patient, or attorney-client relationship is created, and no specific personal, spiritual, or emotional outcome is promised.</p>
+      <p>If you are managing a mental-health condition, trauma, or acute distress, please work with a licensed professional in your state.</p>
+
+      <h2>4. Free content &amp; intellectual property</h2>
+      <p>All free essays, daily notes, Q&amp;A responses, and original text on this site remain © 2026 Constantin Daniel Ziegler. You are welcome to read them, print a copy for personal use, and share links with credit. Please do not republish, scrape, translate for distribution, or resell full essays or guides without written permission.</p>
+
+      <h2>5. Paid 60-minute video conversations</h2>
+      <ul>
+        <li><strong>Price &amp; payment:</strong> The fee (currently <code class="ph">$65 USD</code> per 60-minute call, unless a different rate is displayed on the booking link) is stated upfront before checkout and paid in advance. Applicable taxes, if any, are shown at checkout. Each payment covers a single 60-minute session—no recurring subscription is created.</li>
+        <li><strong>Confirmation:</strong> A call is confirmed only after payment clears and you receive a booking confirmation with the video link.</li>
+        <li><strong>No recording:</strong> Calls are not recorded by the host. Please do not record, screenshot, or publish any part of a session without prior written consent from both participants.</li>
+        <li><strong>Mutual respect &amp; right to decline:</strong> Either side may end a call early if conduct becomes abusive or if the issue clearly calls for clinical/emergency care outside the scope of this space. If I decline a booking before the call starts, you receive a full refund.</li>
+      </ul>
+
+      <h2>6. Cancellations, rescheduling &amp; refunds (calls)</h2>
+      <div class="summary-box">
+        <ul>
+          <li><strong>24+ hours’ notice:</strong> Reschedule once at no cost, or receive a <strong>full refund</strong> to your original payment method.</li>
+          <li><strong>Less than 24 hours’ notice or missed call:</strong> Wait time is 15 minutes from the scheduled start. Late cancellations and no-shows are generally non-refundable, though one courtesy reschedule within 30 days may be offered at my discretion.</li>
+          <li><strong>If I cancel or need to move the call:</strong> You choose either a priority reschedule or a <strong>full refund</strong>.</li>
+          <li><strong>After a completed call:</strong> Completed sessions are non-refundable. If a technical failure on my end prevents the session from happening, email within 7 days and we will reschedule at no charge or issue a full refund.</li>
+        </ul>
+      </div>
+
+      <h2>7. Digital products &amp; workbooks (when offered)</h2>
+      <p>Paid PDF guides or workbooks are delivered electronically via the download link shown after purchase. Because digital files cannot be returned once accessed, digital downloads are <strong>generally final sale once downloaded</strong>. If you experience a duplicate charge, broken download link, or corrupted file, email <a href="mailto:11constantindan@gmail.com">11constantindan@gmail.com</a> within <strong>14 days</strong> of purchase and I will send a working copy or issue a refund.</p>
+
+      <h2>8. Confidentiality &amp; legal limits</h2>
+      <p>I treat private emails and calls with discretion and do not publish identifying stories. However, reflective conversations are <strong>not</strong> covered by legal therapist-patient, clergy-penitent, or attorney-client privilege. Discretion yields where disclosure is required by law or reasonably necessary to prevent imminent serious harm to you or someone else.</p>
+
+      <h2>9. Disclaimers &amp; limitation of liability</h2>
+      <p>This site and all content are provided “as is” without express or implied warranties of any kind. External links (including companion sites or third-party tools) are provided for convenience and are governed by their own terms.</p>
+      <p>To the maximum extent permitted by applicable law, Constantin Daniel Ziegler will not be liable for any indirect, incidental, or consequential damages arising from use of this site or any conversation. For any paid call or digital product, total liability is capped at the amount you actually paid for that specific call or product.</p>
+
+      <h2>10. Governing law &amp; informal resolution</h2>
+      <p>If something goes wrong, please email <a href="mailto:11constantindan@gmail.com">11constantindan@gmail.com</a> first so we can try to sort it out directly and fairly. These terms are governed by the laws of the State of <code class="ph">[Your State]</code>, United States, without regard to conflict-of-law principles.</p>
+
+      <h2>11. Changes &amp; contact</h2>
+      <p>I may update these terms as the site evolves by posting a revised version and effective date here. Changes will not retroactively alter already-confirmed paid bookings. Questions: <a href="mailto:11constantindan@gmail.com">11constantindan@gmail.com</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="index.html" class="logo">“Not Your Church”</a>
+        <p style="margin-top:8px;">Honest conversations about faith and doubt. Independent. Founder-led. Not therapy.</p>
+      </div>
+      <div class="foot-links">
+        <a href="daily.html">Daily</a>
+        <a href="questions.html">Questions</a>
+        <a href="journal.html">Journal</a>
+        <a href="videos.html">Videos</a>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="mailto:11constantindan@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <span>Not therapy or medical advice. In acute crisis (US): call or text 988, or call 911. Outside the US: 112 (EU) or local emergency services. © 2026 Constantin Daniel Ziegler.</span>
+      <span>If Christian categories no longer work for you → <a href="https://draghiciu75-svg.github.io/what-remains-sacred/">What Remains Sacred</a></span>
+    </div>
+  </div>
+</footer>
+
 </body>
 </html>
