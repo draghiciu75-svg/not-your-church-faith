@@ -17,12 +17,12 @@ SITE = Path(__file__).parent.name
 CACHE = Path(".build-cache")
 
 STYLES = {
-    "not-your-church": {
-        "bg": "#0f1419",
-        "text": "#e8e6e3",
-        "muted": "#9a948c",
-        "accent": "#c4a574",
-        "line": "#2a323c",
+    "not-your-church-faith": {
+        "bg": "#f4f6f8",
+        "text": "#1a2332",
+        "muted": "#5a6570",
+        "accent": "#2c4a6e",
+        "line": "#d8dee4",
         "title": "Not Your Church",
         "daily_intro": "Short notes on Mondays, Wednesdays, and Fridays. One honest observation and one question.",
         "questions_intro": "Anonymized questions from readers, answered at length. Newest first.",
