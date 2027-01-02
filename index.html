@@ -6,9 +6,9 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>“Not Your Church” — Honest Conversations About Faith &amp; Doubt</title>
-<meta name="description" content="For many people, leaving church begins not with lost belief but with help that was promised and never arrived.">
+<meta name="description" content="Honest essays and limited free introductory conversations about Christian faith, doubt, church hurt, and life beyond religious institutions.">
 <meta property="og:title" content="Not Your Church">
-<meta property="og:description" content="For many people, leaving church begins not with lost belief but with help that was promised and never arrived.">
+<meta property="og:description" content="Honest essays and free introductory conversations about faith, doubt and life after church. No pressure to agree.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://draghiciu75-svg.github.io/not-your-church-faith/">
 <style>
@@ -223,6 +223,15 @@
  @media (prefers-reduced-motion:reduce) { html {scroll-behavior:auto;} *,*::before,*::after {transition:none!important;} }
   .skip-link { position:absolute; left:16px; top:-100px; z-index:100; padding:10px 16px; background:#fff; color:#000; border-radius:8px; font-weight:700; }
  .skip-link:focus { top:12px; }
+ 
+  .hero { background:linear-gradient(90deg,rgba(255,251,243,.91) 0%,rgba(255,251,243,.72) 43%,rgba(255,251,243,.20) 65%,rgba(15,23,42,.12) 100%),url("./img/editorial/hero-open-door.webp") center/cover no-repeat; }
+  .hero h1 em { color:#8c4100; }
+  .hero-contact-note { color:#0f172a; font-size:.84rem; font-weight:650; margin:-8px 0 18px; }
+  @media(max-width:860px){.hero{background:linear-gradient(rgba(255,251,243,.87),rgba(255,251,243,.77)),url("./img/editorial/hero-open-door.webp") center/cover no-repeat;}}
+  
+ /* Navigation can wrap without clipping at intermediate screen widths. */
+ @media(max-width:1000px){.nav{height:auto;min-height:74px;padding:12px 0;gap:12px;} .nav-links{gap:10px 16px;}}
+ @media(max-width:720px){.nav-links a{min-height:44px;} .nav-links{gap:4px 14px;}}
  </style>
 <link rel="canonical" href="https://draghiciu75-svg.github.io/not-your-church-faith/">
 <meta property="og:image" content="https://draghiciu75-svg.github.io/not-your-church-faith/img/social-card.jpg">
@@ -239,13 +248,13 @@
   <div class="wrap nav">
     <a href="index.html" class="logo">“Not Your Church”</a>
     <nav class="nav-links" aria-label="Main">
-      <a href="index.html" class="active" aria-current="page">Home</a>
+      <a href="index.html#essays">Essays</a>
       <a href="daily.html">Notes</a>
       <a href="questions.html">Questions</a>
       <a href="journal.html">Journal</a>
       <a href="videos.html">Videos</a>
       <a href="about.html">About</a>
-      <a href="about.html#conversation" class="btn btn-amber">Get in touch</a>
+      <a href="conversation.html" class="btn btn-amber">Request a conversation</a>
     </nav>
   </div>
 </header>
@@ -261,9 +270,10 @@
           <p>I have a theology degree, which means I’m professionally qualified to tell you that a casserole and a cliché are not a support system.</p>
         </div>
         <div class="actions">
-          <a href="daily.html" class="btn btn-dark">Read the latest note</a>
-          <a href="#essays" class="btn btn-outline">Browse essays</a>
+          <a href="conversation.html" class="btn btn-dark">Request a free conversation</a>
+          <a href="#essays" class="btn btn-outline">Read the essays</a>
         </div>
+        <p class="hero-contact-note">30 minutes, by email request · Adults only · Limited availability</p>
         <div class="trust">
           <div><b>Former pastor</b>US &amp; Germany</div>
           <div><b>M.A. Theology</b>Friedensau, Germany</div>
@@ -286,7 +296,7 @@
       <div class="section-head">
         <div class="eyebrow-sec">Start where you are</div>
         <h2>When the language of presence outran the actual presence.</h2>
-        <p class="lead">For people still working with Christian categories—Scripture, prayer, doubt, God—who no longer trust institutions that couldn’t keep their promises.</p>
+        <p class="lead">Essays for anyone who still cares about God, Scripture, prayer, or faith but has questions about the institutions that shaped them.</p>
       </div>
       <div class="grid-2">
         <a href="is-doubt-a-failure-of-faith.html" class="card">
@@ -336,7 +346,7 @@
         <a href="daily.html" class="photo-card">
           <div class="photo-thumb"><img src="./img/editorial/morning.webp" alt="Morning light" loading="lazy" onerror="this.style.display='none'"></div>
           <div class="photo-body">
-            <div class="num">Notes</div>
+            
             <h3>Notes</h3>
             <p>Short notes on faith, doubt, and clichés worth retiring.</p>
           </div>
@@ -344,9 +354,9 @@
         <a href="questions.html" class="photo-card">
           <div class="photo-thumb"><img src="./img/editorial/study.webp" alt="Honest conversation" loading="lazy" onerror="this.style.display='none'"></div>
           <div class="photo-body">
-            <div class="num">Questions</div>
+            
             <h3>Questions</h3>
-            <p>The questions you weren’t allowed to ask in Bible study.</p>
+            <p>Questions about belief, doubt, and church life, without a test of orthodoxy.</p>
           </div>
         </a>
         <a href="journal.html" class="photo-card">
@@ -394,7 +404,7 @@
           <h2>Bring the question you’ve been carrying.</h2>
           <p>If you would like to explore a question about faith, doubt or life after church, you can ask about a free, 30-minute introductory conversation. Availability is limited; this is not therapy or ongoing pastoral care.</p>
         </div>
-        <a href="about.html#conversation" class="btn btn-dark">Request a conversation →</a>
+        <a href="conversation.html" class="btn btn-dark">Request a conversation →</a>
       </div>
     </div>
   </section>
@@ -415,7 +425,7 @@
         <a href="about.html">About</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms of use</a>
-        <a href="mailto:11constantindan@gmail.com">Email</a>
+        <a href="conversation.html">Contact</a>
       </div>
     </div>
     <div class="disclaimer">
