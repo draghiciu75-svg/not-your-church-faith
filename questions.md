@@ -44,6 +44,6 @@ date: 22 December 2026
 title: What do I do when anxiety hits at 2 a.m.?
 question: What do I do when anxiety hits at 2 a.m.?
 
-Slow your breath for sixty seconds. Put down the weight of tomorrow for one minute. Read one grounding word if it helps. Faith can accompany psychological and medical care. It does not replace it. You do not need a cliché. You need your nervous system to have a chance to settle.
+Slow your breath for sixty seconds. Put down the weight of tomorrow for one minute. Read one grounding word if it helps. Faith can accompany psychological and medical care. It does not replace it. You do not need a cliché. You need your nervous system to have a chance to settle. If the anxiety keeps returning or feels unmanageable, talk to a doctor or therapist. If you are in immediate danger, call your local emergency number (112 in Europe, 911 in the US).
 
 Question: What would it look like to treat the 2 a.m. moment as something that needs presence rather than a slogan?
