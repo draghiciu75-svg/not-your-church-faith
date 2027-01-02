@@ -223,6 +223,20 @@
  @media (prefers-reduced-motion:reduce) { html {scroll-behavior:auto;} *,*::before,*::after {transition:none!important;} }
   .skip-link { position:absolute; left:16px; top:-100px; z-index:100; padding:10px 16px; background:#fff; color:#000; border-radius:8px; font-weight:700; }
  .skip-link:focus { top:12px; }
+  .latest { padding:28px 0; border-bottom:1px solid rgba(20,45,39,.14); }
+ .latest-label { font-size:.74rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
+ .latest h2 { font:700 1.5rem/1.25 var(--serif); margin:6px 0; }
+ .latest p:last-of-type { max-width:70ch; }
+ @media (max-width:600px) { .hero { background-image: linear-gradient(120deg, rgba(255,250,240,.36), rgba(15,23,42,.12)), url("./img/editorial/hero-open-door-900.webp"); } }
+
+@media (max-width:720px) {
+  .nav { column-gap:11px; row-gap:4px; justify-content:flex-start; padding:10px 0 4px; }
+  .nav .nav-links { display:contents; }
+  .nav .logo { order:0; font-size:.85rem; letter-spacing:0; }
+  .nav .nav-links a.btn-amber { order:1; margin-left:auto; padding:6px 10px; font-size:.72rem; }
+  .nav::after { content:""; order:2; flex-basis:100%; }
+  .nav .nav-links a { order:3; min-height:36px; display:inline-flex; align-items:center; font-size:.76rem; }
+}
  </style>
 <link rel="canonical" href="https://draghiciu75-svg.github.io/not-your-church-faith/">
 <meta property="og:image" content="https://draghiciu75-svg.github.io/not-your-church-faith/img/social-card.jpg">
@@ -231,6 +245,8 @@
 <meta property="og:image:alt" content="Not Your Church">
 <meta property="og:site_name" content="Not Your Church">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Not Your Church", "url": "https://draghiciu75-svg.github.io/not-your-church-faith/", "author": {"@type": "Person", "name": "Constantin Daniel Ziegler", "url": "https://draghiciu75-svg.github.io/not-your-church-faith/about.html"}}</script>
+<link rel="alternate" type="application/rss+xml" title="Not Your Church notes" href="feed.xml">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -272,7 +288,7 @@
       </div>
 
       <div class="hero-photo">
-        <img src="./pastor.jpg" alt="Constantin Daniel Ziegler" onerror="this.style.display='none'">
+        <img width="960" height="715" src="./pastor.jpg" alt="Constantin Daniel Ziegler" onerror="this.style.display='none'">
         <div class="badge">
           <strong>Constantin Daniel Ziegler</strong>
           <span>Founder · Theologian</span>
@@ -280,6 +296,12 @@
       </div>
     </div>
   </section>
+
+  <div class="latest"><div class="wrap">
+<!-- LATEST:START -->
+<p class="latest-label">Latest note · 30 December 2026</p><h2><a href="daily.html#n-2026-12-30">The phrase that should be retired before midnight</a></h2><p>Every December, someone in a church foyer will look at a person who just survived a brutal year and say, "God never gives you more than you can handle."</p>
+<!-- LATEST:END -->
+</div></div>
 
   <section id="essays">
     <div class="wrap">
@@ -334,7 +356,7 @@
       </div>
       <div class="photo-grid">
         <a href="daily.html" class="photo-card">
-          <div class="photo-thumb"><img src="./img/editorial/morning.webp" alt="Morning light" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="photo-thumb"><img width="1000" height="667" src="./img/editorial/morning.webp" alt="Morning light" loading="lazy" onerror="this.style.display='none'"></div>
           <div class="photo-body">
             <div class="num">Notes</div>
             <h3>Notes</h3>
@@ -342,7 +364,7 @@
           </div>
         </a>
         <a href="questions.html" class="photo-card">
-          <div class="photo-thumb"><img src="./img/editorial/study.webp" alt="Honest conversation" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="photo-thumb"><img width="1000" height="751" src="./img/editorial/study.webp" alt="Honest conversation" loading="lazy" onerror="this.style.display='none'"></div>
           <div class="photo-body">
             <div class="num">Questions</div>
             <h3>Questions</h3>
@@ -350,7 +372,7 @@
           </div>
         </a>
         <a href="journal.html" class="photo-card">
-          <div class="photo-thumb"><img src="./img/editorial/pew-notebook.webp" alt="Open notebook" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="photo-thumb"><img width="1000" height="562" src="./img/editorial/pew-notebook.webp" alt="Open notebook" loading="lazy" onerror="this.style.display='none'"></div>
           <div class="photo-body">
             <div class="num">Local storage</div>
             <h3>Local Journal</h3>
@@ -358,7 +380,7 @@
           </div>
         </a>
         <a href="videos.html" class="photo-card">
-          <div class="photo-thumb"><img src="./img/editorial/mountain.webp" alt="Quiet landscape" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="photo-thumb"><img width="1000" height="667" src="./img/editorial/mountain.webp" alt="Quiet landscape" loading="lazy" onerror="this.style.display='none'"></div>
           <div class="photo-body">
             <div class="num">Video</div>
             <h3>Short Reflections</h3>
